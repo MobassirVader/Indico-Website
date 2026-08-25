@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,600&amp;family=Jost:wght@300;400;500;600&amp;display=swap" rel="stylesheet">
+  <style>
+    html { scroll-behavior: smooth; }
+    body { margin: 0; background: #14100e; }
+    a { color: #c9a24a; text-decoration: none; }
+    a:hover { color: #e0bd6e; }
+    * { box-sizing: border-box; }
+  </style>
+</helmet>
+
+<div style="font-family:'Jost',sans-serif; background:#14100e; color:#efe8db; min-height:100vh;">
+
+  <nav data-screen-label="NAV" style="position:sticky; top:0; z-index:50; display:flex; align-items:center; justify-content:space-between; padding:18px 48px; background:rgba(20,16,14,0.92); backdrop-filter:blur(6px); border-bottom:1px solid rgba(201,162,74,0.2);">
+    <a href="#home" style="font-family:'Cormorant Garamond',serif; font-style:italic; font-size:30px; font-weight:600; color:#d9b96a; letter-spacing:0.5px;">IndiCo</a>
+    <div style="display:flex; gap:36px; font-size:15px; letter-spacing:0.3px;">
+      <a href="#home" style="color:#efe8db;">Home</a>
+      <a href="#about" style="color:#efe8db;">About</a>
+      <a href="#products" style="color:#efe8db;">Products</a>
+      <a href="#where-to-buy" style="color:#efe8db;">Where to Buy</a>
+      <a href="#contact" style="color:#efe8db;">Contact</a>
+    </div>
+  </nav>
+
+  <section id="home" data-screen-label="HOME / HERO" style="min-height:88vh; display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center; padding:80px 24px; background:radial-gradient(ellipse at 50% 0%, rgba(201,162,74,0.14), transparent 60%), #14100e;">
+    <div style="font-size:13px; letter-spacing:3px; text-transform:uppercase; color:#a9723f; margin-bottom:22px;">Stone-Ground Spices</div>
+    <h1 style="font-family:'Cormorant Garamond',serif; font-weight:600; font-size:clamp(40px,6vw,76px); line-height:1.08; margin:0 0 24px; max-width:900px; color:#f5efe2;">Pure by Nature.<br>Powered by Flavour.</h1>
+    <p style="max-width:560px; font-size:18px; line-height:1.7; color:#c9c0af; margin:0 0 40px;">Chilli, coriander, cumin and turmeric — dried and stone-ground into powder, with no added chemicals, no preservatives and no artificial colour.</p>
+    <div style="display:flex; gap:18px; flex-wrap:wrap; justify-content:center;">
+      <a href="#products" style="padding:14px 32px; background:#c9a24a; color:#14100e; border-radius:2px; font-size:15px; font-weight:500; letter-spacing:0.3px;">View Products</a>
+      <a href="#where-to-buy" style="padding:14px 32px; border:1px solid #c9a24a; color:#e5d4a3; border-radius:2px; font-size:15px; font-weight:500; letter-spacing:0.3px;">Find a Stockist</a>
+    </div>
+  </section>
+
+  <sc-if value="{{showTrustBadges}}" hint-placeholder-val="{{true}}">
+    <div style="display:flex; justify-content:center; gap:56px; flex-wrap:wrap; padding:28px 24px; border-top:1px solid rgba(201,162,74,0.18); border-bottom:1px solid rgba(201,162,74,0.18);">
+      <div style="font-size:13px; letter-spacing:1px; text-transform:uppercase; color:#a9723f;">No Added Chemicals</div>
+      <div style="font-size:13px; letter-spacing:1px; text-transform:uppercase; color:#a9723f;">No Preservatives</div>
+      <div style="font-size:13px; letter-spacing:1px; text-transform:uppercase; color:#a9723f;">No Artificial Colour</div>
+      <div style="font-size:13px; letter-spacing:1px; text-transform:uppercase; color:#a9723f;">100% Original and Pure</div>
+    </div>
+  </sc-if>
+
+  <section id="about" data-screen-label="ABOUT" style="display:grid; grid-template-columns:1.1fr 1fr; gap:64px; align-items:center; padding:110px 64px; max-width:1200px; margin:0 auto;">
+    <div>
+      <div style="font-size:13px; letter-spacing:3px; text-transform:uppercase; color:#a9723f; margin-bottom:18px;">Our Story</div>
+      <h2 style="font-family:'Cormorant Garamond',serif; font-weight:600; font-size:40px; margin:0 0 24px; color:#f5efe2;">Ground the way Indian kitchens always have</h2>
+      <p style="font-size:16px; line-height:1.85; color:#c9c0af; margin:0 0 18px;">IndiCo starts with whole spice — red chilli, coriander seed, cumin seed, turmeric root — dried and stone-ground into fine powder. No shortcuts taken to speed up the batch or extend its shelf life.</p>
+      <p style="font-size:16px; line-height:1.85; color:#c9c0af; margin:0;">Every pack carries the same promise printed on it: no added chemicals, no preservatives, no artificial colour. Just the spice, and nothing else.</p>
+    </div>
+    <div style="border-radius:2px; overflow:hidden; box-shadow:0 30px 60px rgba(0,0,0,0.45); aspect-ratio:4/5;">
+      <img src="assets/turmeric-powder.png" alt="IndiCo Turmeric Powder pack" style="display:block; width:100%; height:100%; object-fit:cover;">
+    </div>
+  </section>
+
+  <section id="products" data-screen-label="PRODUCTS" style="padding:100px 64px; background:#191411;">
+    <div style="text-align:center; max-width:640px; margin:0 auto 56px;">
+      <div style="font-size:13px; letter-spacing:3px; text-transform:uppercase; color:#a9723f; margin-bottom:18px;">Our Range</div>
+      <h2 style="font-family:'Cormorant Garamond',serif; font-weight:600; font-size:40px; margin:0; color:#f5efe2;">Four Everyday Spices</h2>
+    </div>
+    <div style="display:grid; grid-template-columns:{{gridCols}}; gap:32px; max-width:1200px; margin:0 auto;">
+      <sc-for list="{{products}}" as="item" hint-placeholder-count="4">
+        <div style="background:#14100e; border-top:4px solid {{item.accent}}; border-radius:2px; overflow:hidden; display:flex; flex-direction:column;">
+          <div style="aspect-ratio:1/1; overflow:hidden;">
+            <img src="{{item.img}}" alt="{{item.name}}" style="display:block; width:100%; height:100%; object-fit:cover;">
+          </div>
+          <div style="padding:22px 22px 26px;">
+            <div style="font-family:'Cormorant Garamond',serif; font-weight:600; font-size:22px; color:#f5efe2;">{{item.name}}</div>
+            <div style="font-size:15px; color:#8f8676; margin:2px 0 16px;">{{item.hindi}}</div>
+            <div style="display:flex; flex-direction:column; gap:8px;">
+              <div style="display:flex; justify-content:space-between; font-size:14px; border-top:1px solid rgba(201,162,74,0.18); padding-top:8px;">
+                <span style="color:#c9c0af;">100g</span>
+                <span style="color:{{item.accent}}; font-weight:500;">₹{{item.price100}}</span>
+              </div>
+              <div style="display:flex; justify-content:space-between; font-size:14px; border-top:1px solid rgba(201,162,74,0.18); padding-top:8px;">
+                <span style="color:#c9c0af;">200g</span>
+                <span style="color:{{item.accent}}; font-weight:500;">₹{{item.price200}}</span>
+              </div>
+<sc-if value="{{item.has500}}" hint-placeholder-val="{{true}}">
+              <div style="display:flex; justify-content:space-between; font-size:14px; border-top:1px solid rgba(201,162,74,0.18); padding-top:8px;">
+                <span style="color:#c9c0af;">500g</span>
+                <span style="color:{{item.accent}}; font-weight:500;">₹{{item.price500}}</span>
+              </div>
+              </sc-if>
+            </div>
+          </div>
+        </div>
+      </sc-for>
+    </div>
+  </section>
+
+  <section id="where-to-buy" data-screen-label="WHERE TO BUY" style="padding:110px 64px; text-align:center;">
+    <div style="font-size:13px; letter-spacing:3px; text-transform:uppercase; color:#a9723f; margin-bottom:18px;">Where to Buy</div>
+    <h2 style="font-family:'Cormorant Garamond',serif; font-weight:600; font-size:36px; margin:0 0 20px; color:#f5efe2;">Available Through Retail &amp; Wholesale Partners</h2>
+    <p style="max-width:600px; margin:0 auto 36px; font-size:16px; line-height:1.8; color:#c9c0af;">IndiCo is stocked through retail and wholesale partners. To find a stockist near you, or to bring IndiCo into your store, get in touch with our team.</p>
+    <a href="#contact" style="display:inline-block; padding:14px 32px; background:#c9a24a; color:#14100e; border-radius:2px; font-size:15px; font-weight:500; letter-spacing:0.3px;">Become a Stockist</a>
+  </section>
+
+  <section id="contact" data-screen-label="CONTACT" style="padding:110px 64px; background:#191411;">
+    <div style="max-width:1000px; margin:0 auto; display:grid; grid-template-columns:1fr 1fr; gap:64px;">
+      <div>
+        <div style="font-size:13px; letter-spacing:3px; text-transform:uppercase; color:#a9723f; margin-bottom:18px;">Get in Touch</div>
+        <h2 style="font-family:'Cormorant Garamond',serif; font-weight:600; font-size:36px; margin:0 0 26px; color:#f5efe2;">Questions, orders, or stockist enquiries</h2>
+        <div style="display:flex; flex-direction:column; gap:14px;">
+          
+          <div style="border:1px solid rgba(201,162,74,0.3); border-radius:2px; padding:14px 16px; font-size:15px; color:#efe8db;">+91 87570 64626</div>
+          <div style="border:1px solid rgba(201,162,74,0.3); border-radius:2px; padding:14px 16px; font-size:15px; color:#efe8db; line-height:1.5;">Taslim Nagar, Mirzabhag Road, Araria, Bihar 854311</div>
+        </div>
+      </div>
+      <form style="display:flex; flex-direction:column; gap:14px;">
+        <input type="text" placeholder="Your name" style="padding:14px 16px; background:#14100e; border:1px solid rgba(201,162,74,0.3); color:#efe8db; border-radius:2px; font-family:'Jost',sans-serif; font-size:14px;">
+        <input type="tel" placeholder="Your phone number" style="padding:14px 16px; background:#14100e; border:1px solid rgba(201,162,74,0.3); color:#efe8db; border-radius:2px; font-family:'Jost',sans-serif; font-size:14px;">
+        <textarea placeholder="Your message" rows="4" style="padding:14px 16px; background:#14100e; border:1px solid rgba(201,162,74,0.3); color:#efe8db; border-radius:2px; font-family:'Jost',sans-serif; font-size:14px; resize:vertical;"></textarea>
+        <button type="button" style="padding:14px 32px; background:#c9a24a; color:#14100e; border:none; border-radius:2px; font-size:15px; font-weight:500; letter-spacing:0.3px; cursor:pointer; align-self:flex-start;">Send Message</button>
+      </form>
+    </div>
+  </section>
+
+  <footer style="padding:40px 64px; display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:16px; border-top:1px solid rgba(201,162,74,0.18);">
+    <div style="font-family:'Cormorant Garamond',serif; font-style:italic; font-size:22px; color:#d9b96a;">IndiCo</div>
+    <div style="font-size:13px; color:#8f8676;">© 2026 IndiCo · Pure by Nature, Powered by Flavour</div>
+  </footer>
+
+</div>
+
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;accentMode&quot;: {&quot;editor&quot;: &quot;enum&quot;, &quot;default&quot;: &quot;Colorful accents&quot;, &quot;options&quot;: [&quot;Colorful accents&quot;, &quot;Gold monochrome&quot;], &quot;tsType&quot;: &quot;string&quot;, &quot;section&quot;: &quot;Products&quot;}, &quot;showTrustBadges&quot;: {&quot;editor&quot;: &quot;boolean&quot;, &quot;default&quot;: true, &quot;tsType&quot;: &quot;boolean&quot;, &quot;section&quot;: &quot;Layout&quot;}, &quot;productColumns&quot;: {&quot;editor&quot;: &quot;enum&quot;, &quot;default&quot;: &quot;Wide (4 columns)&quot;, &quot;options&quot;: [&quot;Wide (4 columns)&quot;, &quot;Compact (2 columns)&quot;], &quot;tsType&quot;: &quot;string&quot;, &quot;section&quot;: &quot;Layout&quot;}}">
+class Component extends DCLogic {
+  renderVals() {
+    const accentMode = this.props.accentMode ?? "Colorful accents";
+    const gold = "#c9a24a";
+    const raw = [
+      { id: "turmeric", name: "Turmeric Powder", hindi: "हल्दी पाउडर", label: "Turmeric (Haldi)", weight: "500g", img: "assets/turmeric-powder.png", accent: "#d98c1f", price100: 53, price200: 96, price500: 240, priceLoose: 300 },
+      { id: "chilli", name: "Chilli Powder", hindi: "मिर्च पाउडर", label: "Chilli (Mirchi)", weight: "500g", img: "assets/chilli-powder.png", accent: "#c0392b", price100: 70, price200: 135, price500: 330, priceLoose: 320 },
+      { id: "coriander", name: "Coriander Powder", hindi: "धनिया पाउडर", label: "Coriander (Dhania)", weight: "500g", img: "assets/coriander-powder.png", accent: "#4c9a5b", price100: 48, price200: 88, price500: 215, priceLoose: 250 },
+      { id: "cumin", name: "Cumin Powder", hindi: "जीरा पाउडर", label: "Cumin (Jeera)", weight: "200g", img: "assets/cumin-powder.png", accent: "#a9723f", price100: 95, price200: 180, price500: null, priceLoose: 560, has500: false }
+    ];
+    const products = raw.map(p => ({ ...p, has500: p.has500 ?? true, accent: accentMode === "Gold monochrome" ? gold : p.accent }));
+    const showTrustBadges = this.props.showTrustBadges ?? true;
+    const cols = this.props.productColumns ?? "Wide (4 columns)";
+    const gridCols = cols === "Compact (2 columns)" ? "repeat(2, minmax(0,1fr))" : "repeat(auto-fit, minmax(240px,1fr))";
+    return { products, showTrustBadges, gridCols };
+  }
+}
+</script>
+</body>
+</html>
